@@ -34,7 +34,6 @@ public class TagManagerApp extends Application {
 
             if (text.isEmpty()) {
                 statusLabel.setText("Ошибка: поле пустое!");
-                return;
             }
 
             // Метод add() у Set возвращает true, если элемента ещё не было, и false — если это дубликат
@@ -59,7 +58,7 @@ public class TagManagerApp extends Application {
         clearButton.setOnAction(event -> {
             uniqueTags.clear();
             listView.getItems().clear();
-            statusLabel.setText("Список очищен.");
+            statusLabel.setText("Список говна очищен.");
         });
 
         // 4. Компоновка элементов в окне
